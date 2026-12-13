@@ -34,7 +34,7 @@ public class Book extends Media {
     public void setStock(int stock) {
         this.stock = stock;
     }
-
+// add in arrayl
     public void addReview(Review review) {
         System.out.println("User: " + review.getUsername() + " rate: " + review.getRating());
 
