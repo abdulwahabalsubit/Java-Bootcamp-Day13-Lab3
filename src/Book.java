@@ -1,6 +1,3 @@
-import java.util.Arrays;
-import java.util.List;
-
 public class Book extends Media {
     private int stock;
     private Review[] reviews;
@@ -34,8 +31,10 @@ public class Book extends Media {
     public void setStock(int stock) {
         this.stock = stock;
     }
-// add in arrayl
+
+    // add in array
     public void addReview(Review review) {
+
         System.out.println("User: " + review.getUsername() + " rate: " + review.getRating());
 
     }
